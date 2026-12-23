@@ -1,49 +1,56 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="justcallme-wsa">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#1e1f22"/>
-      <stop offset="0.55" stop-color="#252629"/>
-      <stop offset="1" stop-color="#313338"/>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0b0b10"/>
+      <stop offset="1" stop-color="#121019"/>
     </linearGradient>
-    <radialGradient id="glow1" cx="78%" cy="28%" r="48%">
-      <stop offset="0" stop-color="#5865f2" stop-opacity="0.45"/>
-      <stop offset="1" stop-color="#5865f2" stop-opacity="0"/>
+    <radialGradient id="glow" cx="12%" cy="40%" r="55%">
+      <stop offset="0" stop-color="#a855f7" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#a855f7" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="glow2" cx="15%" cy="82%" r="42%">
-      <stop offset="0" stop-color="#23a55a" stop-opacity="0.28"/>
-      <stop offset="1" stop-color="#23a55a" stop-opacity="0"/>
+    <radialGradient id="glow2" cx="85%" cy="75%" r="50%">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
     </radialGradient>
-    <linearGradient id="name" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#ffffff"/>
-      <stop offset="0.55" stop-color="#e8e9eb"/>
-      <stop offset="1" stop-color="#b5b9be"/>
+    <linearGradient id="mark" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#a855f7"/>
+      <stop offset="1" stop-color="#22d3ee"/>
+    </linearGradient>
+    <linearGradient id="rule" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#a855f7" stop-opacity="0.9"/>
+      <stop offset="0.5" stop-color="#22d3ee" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
     </linearGradient>
   </defs>
 
-  <rect width="1200" height="340" fill="url(#bg)"/>
-  <rect width="1200" height="340" fill="url(#glow1)"/>
-  <rect width="1200" height="340" fill="url(#glow2)"/>
+  <rect width="1200" height="300" fill="url(#bg)"/>
+  <rect width="1200" height="300" fill="url(#glow)"/>
+  <rect width="1200" height="300" fill="url(#glow2)"/>
 
-  <!-- grid -->
-  <g stroke="#ffffff" stroke-opacity="0.045" stroke-width="1">
-    <path d="M0 60 H1200M0 120 H1200M0 180 H1200M0 240 H1200M0 300 H1200"/>
-    <path d="M150 0 V340M300 0 V340M450 0 V340M600 0 V340M750 0 V340M900 0 V340M1050 0 V340"/>
+  <!-- W mark -->
+  <path d="M80 178 L112 118 L144 178 L176 118 L208 178"
+        fill="none" stroke="url(#mark)" stroke-width="13"
+        stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- name -->
+  <text x="252" y="152" font-family="sans-serif" font-size="58" font-weight="800"
+        letter-spacing="-1.5" fill="#f4f4f5">justcallme-wsa</text>
+
+  <!-- identity line -->
+  <text x="254" y="190" font-family="monospace" font-size="19" fill="#a1a1aa">native software &#183; rust &#183; vulkan &#183; linux</text>
+
+  <!-- terminal hint -->
+  <g font-family="monospace" font-size="15">
+    <text x="80" y="252" fill="#71717a">void@linux</text>
+    <text x="168" y="252" fill="#a855f7">~</text>
+    <text x="188" y="252" fill="#71717a">% whoami</text>
+    <text x="292" y="252" fill="#e4e4e7">deniz</text>
+    <rect x="348" y="240" width="9" height="15" fill="#22d3ee"/>
   </g>
 
-  <!-- constellation -->
-  <g stroke="#5865f2" stroke-opacity="0.5" stroke-width="1.5" fill="none">
-    <path d="M930 120 L1060 70 L1120 160 L1015 205 L930 120"/>
-  </g>
-  <g fill="#5865f2">
-    <circle cx="1060" cy="70" r="5"/>
-    <circle cx="930" cy="120" r="3" fill-opacity="0.7"/>
-    <circle cx="1120" cy="160" r="3" fill-opacity="0.8"/>
-    <circle cx="1015" cy="205" r="2.5" fill-opacity="0.6"/>
-    <circle cx="830" cy="61" r="2" fill-opacity="0.5"/>
-  </g>
+  <!-- site -->
+  <text x="1120" y="252" text-anchor="end" font-family="monospace" font-size="15" fill="#71717a">wsamiawclient.lol</text>
 
-  <rect x="80" y="96" width="46" height="4" rx="2" fill="#5865f2"/>
-  <text x="80" y="152" font-family="DejaVu Sans Mono, monospace" font-size="54" font-weight="bold" fill="url(#name)">justcallme-wsa</text>
-  <text x="80" y="207" font-family="DejaVu Sans Mono, monospace" font-size="16" fill="#94a3b4">rust · native apps · arch / omarchy · one too many linux rice</text>
-  <text x="80" y="246" font-family="DejaVu Sans Mono, monospace" font-size="11" fill="#5865f2" letter-spacing="3">GITHUB.COM/DENIZWSA</text>
+  <!-- rule -->
+  <rect x="80" y="272" width="1040" height="1.5" fill="url(#rule)"/>
 </svg>
