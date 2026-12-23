@@ -8,29 +8,15 @@
 &nbsp;
 <img src="https://img.shields.io/badge/located-T%C3%BCrkiye-3c75d8?style=for-the-badge&logo=googlemaps&logoColor=white"/>
 
-
-<br/>
-
-[**about**](#-who-are-you-again) &nbsp;·&nbsp; [**stack**](#-stack) &nbsp;·&nbsp; [**projects**](#-current-orbit) &nbsp;·&nbsp; [**stats**](#-stats) &nbsp;·&nbsp; [**now**](#-current-nonsense) &nbsp;·&nbsp; [**contact**](#-reach-me)
-
 <img src="https://raw.githubusercontent.com/Denizwsa/Denizwsa/main/assets/divider.svg" width="100%" alt=""/>
-
-<sub><code>rust · full stack · native · building Discord in Rust · arch/omarchy rice</code></sub>
 
 </div>
 
-## 💥 who are you again?
+## about
 
-I'm **Deniz — "Justcallme-wsa"**. `@Denizwsa` here, `denizkwsa` everywhere else.
+Deniz. `@Denizwsa` on GitHub, `denizkwsa` elsewhere. I write native software, mostly Rust, sometimes C++ when the build system cooperates. On Void Linux these days (Arch/Omarchy before that), Wayland only.
 
-I write native software, mostly in Rust, occasionally in C++ when the build system is feeling confident. I tear things apart, rebuild them smaller, then convince the README to make it look intentional. Linux (Void now, Arch/Omarchy before) daily driver, Wayland only.
-
-- 🪽 **[Drift](https://github.com/Denizwsa/drift)** — a native Discord client in Rust. No Electron. No excuses. *(archived)*
-- 🎮 **[Liquidwsa](https://github.com/Denizwsa/Liquidwsa)** — free Minecraft hacked client (utility mod, Fabric). *(archived)*
-- 🖌️ **[wsarndr](https://github.com/Denizwsa/wsarndr)** — 2D vector renderer, Rust + Vulkan + JNI. *(archived)*
-- 🌳 **[omarchy-superlig](https://github.com/Denizwsa/omarchy-superlig)** — Omarchy bar plugin: Maçkolik football. *(archived)*
-
-## 🛠️ stack
+## stack
 
 <p>
   <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white"/>
@@ -41,64 +27,39 @@ I write native software, mostly in Rust, occasionally in C++ when the build syst
   <img src="https://img.shields.io/badge/Vulkan-AC162C?style=for-the-badge&logo=vulkan&logoColor=white"/>
   <img src="https://img.shields.io/badge/QML%2FQt-41CD52?style=for-the-badge&logo=qt&logoColor=white"/>
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Void%20Linux-478061?style=for-the-badge&logo=linux&logoColor=white"/>
-  <img src="https://img.shields.io/badge/git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
 </p>
 
-## 🧠 how I build
+## selected work
 
-- native first. Electron is a suggestion, not a lifestyle.
-- small commits or it didn't happen.
-- if the machine can't run it, it wasn't built.
-- RE the thing, don't ask the thing.
+| repo | what | lang | ★ |
+|:---|:---|:---:|---:|
+| [drift](https://github.com/Denizwsa/drift) | native Discord client in pure Rust | Rust | 2 |
+| [wsarndr](https://github.com/Denizwsa/wsarndr) | embeddable 2D vector renderer, Rust + Vulkan + JNI | Rust / Java / GLSL | 1 |
+| [Raven-bSplus](https://github.com/Denizwsa/Raven-bSplus) | Raven bS fork | Java | 4 |
+| [Liquidwsa](https://github.com/Denizwsa/Liquidwsa) | Minecraft utility client | Kotlin | 1 |
+| [omarchy-superlig](https://github.com/Denizwsa/omarchy-superlig) | Omarchy bar plugin: Maçkolik football scores for 18 leagues | QML | 0 |
+| [wsalauncher](https://github.com/Denizwsa/wsalauncher) | desktop application launcher | C++ | 0 |
 
-## 🚀 current orbit
+Most of these are archived now: they work, they just don't move anymore.
 
-<table>
-<tr><td>
+## active
 
-**🪽 Drift** — Discord in pure Rust
-<sub>gateway + REST reverse-engineered, native rendering, QR/2FA login, no Chromium tax.</sub>
+**Wsa** - my Minecraft client, private for now. Currently on Minecraft 26.4, built on the Krs base, with the old Wsamiaw GUI running on NanoVG beside the Krs one.
 
-```
-text / DMs / servers / live-stream previews
-email + QR + TOTP login · voice protocol (WIP)
-```
+## stats
 
-</td><td>
-
-**🖌️ wsarndr** — Vulkan, no excuses
-<sub>standalone 2D vector renderer, embeddable, JNI bridge.</sub>
-
-```
-embedded in apps · no GPU driver drama (mostly)
-```
-
-</td></tr>
-</table>
-
-## 📊 stats
 <div align="center">
-<img src="https://raw.githubusercontent.com/Denizwsa/Denizwsa/main/assets/stats.svg" width="100%" alt="Denizwsa — real numbers from the GitHub API"/>
+<img src="https://raw.githubusercontent.com/Denizwsa/Denizwsa/main/assets/stats.svg" width="100%" alt="Denizwsa - numbers from the GitHub API"/>
 </div>
 
-| repo | what | language |
-|:---|:---|:---|
-| [🪽 drift](https://github.com/Denizwsa/drift) | native Discord client, no Electron | Rust |
-| [🖌️ wsarndr](https://github.com/Denizwsa/wsarndr) | embeddable 2D vector renderer, Vulkan | Rust |
-| [🎮 Liquidwsa](https://github.com/Denizwsa/Liquidwsa) | free Minecraft hacked client (utility mod) | Kotlin |
-| [🟥 Raven-bSplus](https://github.com/Denizwsa/Raven-bSplus) | Raven bS fork, half AI-coded | Java |
-| [🌳 omarchy-superlig](https://github.com/Denizwsa/omarchy-superlig) | Omarchy bar plugin: Maçkolik football | QML |
-| [⚙️ wsalauncher](https://github.com/Denizwsa/wsalauncher) | desktop launcher | C++ |
+## now
 
-## 🧠 current nonsense
+- porting the client to 26.4 and keeping the old GUI alive on NanoVG
+- making Discord native again, because Electron on a low-RAM box is a hate crime
+- Vulkan renderer in Rust, JNI and all
+- Void Linux + Wayland
 
-- making **Discord native** because Electron on a low-RAM box is a hate crime
-- porting **Minecraft 26.4** on the Krs base (`wsamiaw-nextgen`) — every crash signature documented
-- writing a **Vulkan** renderer **pure** in Rust, JNI and all
-- Omarchy desktop: frame-sized Hyprland bars, football widgets, nobody asked
-
-## 📬 reach me
+## contact
 
 <div align="center">
 
@@ -110,8 +71,6 @@ embedded in apps · no GPU driver drama (mostly)
 
 <img src="https://raw.githubusercontent.com/Denizwsa/Denizwsa/main/assets/divider.svg" width="100%" alt=""/>
 
-`denizkwsa` · `wsamiawclient.lol` · **native over electron, always**
----
 <div align="center">
 
 [![Buy me a coffee](https://img.buymeacoffee.com/button-api/?text=Buy%20me%20a%20coffee&emoji=%E2%98%95&slug=denizkwsa&button_colour=FFDD00&font_colour=000000&font_family=Cookie&outline_colour=000000&coffee_colour=ffffff)](https://buymeacoffee.com/denizkwsa)
